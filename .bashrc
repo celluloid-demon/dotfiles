@@ -19,6 +19,13 @@ if ! [[ "$PATH" =~ "$HOME/.local/bin:$HOME/bin:" ]]; then
 
 fi
 
+# Make every device Morrowind-ready, lol
+if ! [[ "$PATH" =~ "$HOME/Applications/OpenMW.portable/app:" ]]; then
+
+    PATH="$HOME/Applications/OpenMW.portable/app:$PATH"
+
+fi
+
 export PATH
 
 # User specific aliases and functions
