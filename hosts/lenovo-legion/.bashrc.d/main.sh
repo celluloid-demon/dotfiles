@@ -24,8 +24,9 @@ _HELPER_SCRIPTS="${_LIB}/helper-scripts"
 [ -f "${_ALIASES}/sudo.sh"       ] && . "${_ALIASES}/sudo.sh"
 [ -f "${_ALIASES}/toys.sh"       ] && . "${_ALIASES}/toys.sh"
 
-[ -f "${_ALIASES}/tre.sh"        ] && . "${_ALIASES}/tre.sh"
-# [ -f "${_ALIASES}/tree.sh"       ] && . "${_ALIASES}/tree.sh"
+# Choose one:
+  [ -f "${_ALIASES}/tre.sh"      ] && . "${_ALIASES}/tre.sh"
+# [ -f "${_ALIASES}/tree.sh"     ] && . "${_ALIASES}/tree.sh"
 
 #################################
 #                               #
