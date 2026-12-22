@@ -1,12 +1,12 @@
 
-# Declare constants
-readonly _DOTFILES="${HOME}/.dotfiles"
-readonly _LIB="${_DOTFILES}/lib/bash"
+# Declare (temporary) constants, will unset later (incompatible with 'readonly')
+_DOTFILES="${HOME}/.dotfiles"
+_LIB="${_DOTFILES}/lib/bash"
 
-readonly _ALIASES="${_LIB}/aliases"
-readonly _COMPLETIONS="${_LIB}/completions"
-readonly _FUNCTIONS="${_LIB}/functions"
-readonly _HELPER_SCRIPTS="${_LIB}/helper-scripts"
+_ALIASES="${_LIB}/aliases"
+_COMPLETIONS="${_LIB}/completions"
+_FUNCTIONS="${_LIB}/functions"
+_HELPER_SCRIPTS="${_LIB}/helper-scripts"
 
 #############################
 #                           #
