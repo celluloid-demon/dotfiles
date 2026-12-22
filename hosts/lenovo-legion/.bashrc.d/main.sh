@@ -1,12 +1,12 @@
 
 # Declare constants
-local _DOTFILES="${HOME}/.dotfiles"
-local _LIB="${_DOTFILES}/lib/bash"
+readonly _DOTFILES="${HOME}/.dotfiles"
+readonly _LIB="${_DOTFILES}/lib/bash"
 
-local _ALIASES="${_LIB}/aliases"
-local _COMPLETIONS="${_LIB}/completions"
-local _FUNCTIONS="${_LIB}/functions"
-local _HELPER_SCRIPTS="${_LIB}/helper-scripts"
+readonly _ALIASES="${_LIB}/aliases"
+readonly _COMPLETIONS="${_LIB}/completions"
+readonly _FUNCTIONS="${_LIB}/functions"
+readonly _HELPER_SCRIPTS="${_LIB}/helper-scripts"
 
 #############################
 #                           #
