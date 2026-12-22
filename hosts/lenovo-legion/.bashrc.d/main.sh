@@ -1,0 +1,70 @@
+
+# Declare constants
+local _DOTFILES="${HOME}/.dotfiles"
+local _LIB="${_DOTFILES}/lib/bash"
+
+local _ALIASES="${_LIB}/aliases"
+local _COMPLETIONS="${_LIB}/completions"
+local _FUNCTIONS="${_LIB}/functions"
+local _HELPER_SCRIPTS="${_LIB}/helper-scripts"
+
+#############################
+#                           #
+#          Aliases          #
+#                           #
+#############################
+
+[ -f "${_ALIASES}/checksum.sh"   ] && . "${_ALIASES}/checksum.sh"
+[ -f "${_ALIASES}/common.sh"     ] && . "${_ALIASES}/common.sh"
+[ -f "${_ALIASES}/docker.sh"     ] && . "${_ALIASES}/docker.sh"
+[ -f "${_ALIASES}/ds_store.sh"   ] && . "${_ALIASES}/ds_store.sh"
+[ -f "${_ALIASES}/git.sh"        ] && . "${_ALIASES}/git.sh"
+[ -f "${_ALIASES}/networking.sh" ] && . "${_ALIASES}/networking.sh"
+[ -f "${_ALIASES}/shell.sh"      ] && . "${_ALIASES}/shell.sh"
+[ -f "${_ALIASES}/sudo.sh"       ] && . "${_ALIASES}/sudo.sh"
+[ -f "${_ALIASES}/toys.sh"       ] && . "${_ALIASES}/toys.sh"
+
+[ -f "${_ALIASES}/tre.sh"        ] && . "${_ALIASES}/tre.sh"
+# [ -f "${_ALIASES}/tree.sh"       ] && . "${_ALIASES}/tree.sh"
+
+#################################
+#                               #
+#          Completions          #
+#                               #
+#################################
+
+[ -f "${_COMPLETIONS}/ssh.sh" ] && . "${_COMPLETIONS}/ssh.sh"
+
+###############################
+#                             #
+#          Functions          #
+#                             #
+###############################
+
+[ -f "${_FUNCTIONS}/compress.sh" ] && . "${_FUNCTIONS}/compress.sh"
+[ -f "${_FUNCTIONS}/fs.sh"       ] && . "${_FUNCTIONS}/fs.sh"
+[ -f "${_FUNCTIONS}/git.sh"      ] && . "${_FUNCTIONS}/git.sh"
+
+####################################
+#                                  #
+#          Helper-scripts          #
+#                                  #
+####################################
+
+if ! [[ "$PATH" =~ "${_HELPER_SCRIPTS}:" ]]; then
+
+    PATH="${_HELPER_SCRIPTS}:${PATH}"
+
+fi
+
+export PATH
+
+# Cleanup
+unset _ALIASES
+unset _COMPLETIONS
+unset _FUNCTIONS
+unset _HELPER_SCRIPTS
+
+# (in reverse-order, not sure it matters but here it is...)
+unset _LIB
+unset _DOTFILES
