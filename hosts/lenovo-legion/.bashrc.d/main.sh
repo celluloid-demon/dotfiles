@@ -77,6 +77,9 @@ export PATH
 
 DOTFILE_PATCHES="${_PATCHES}"
 
+# debug
+echo "$DOTFILE_PATCHES"
+
 export DOTFILE_PATCHES
 
 #############################
