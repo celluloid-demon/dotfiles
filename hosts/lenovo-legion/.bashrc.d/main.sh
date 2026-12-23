@@ -14,6 +14,7 @@ _COMPLETIONS="${_LIB}/completions"
 _FUNCTIONS="${_LIB}/functions"
 _HELPER_SCRIPTS="${_LIB}/helper-scripts"
 _OTHER="${LIB}/other"
+_PATCHES="${LIB}/patches"
 
 #############################
 #                           #
@@ -74,9 +75,9 @@ export PATH
 #                           #
 #############################
 
-LOL="lol"
+DOTFILE_PATCHES="${_PATCHES}"
 
-export LOL
+export DOTFILE_PATCHES
 
 #############################
 #                           #
