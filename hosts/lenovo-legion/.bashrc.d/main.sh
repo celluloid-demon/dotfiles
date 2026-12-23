@@ -73,7 +73,8 @@ export PATH
 #                        #
 ##########################
 
-[ -f "${_OTHER}/fastfetch.sh" ] && . "${_OTHER}/fastfetch.sh"
+# (Execute; do not source)
+[ -f "${_OTHER}/fastfetch.sh" ] && ./"${_OTHER}/fastfetch.sh"
 
 #############################
 #                           #
