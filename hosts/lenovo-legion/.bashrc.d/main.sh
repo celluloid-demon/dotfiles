@@ -13,6 +13,7 @@ _ALIASES="${_LIB}/aliases"
 _COMPLETIONS="${_LIB}/completions"
 _FUNCTIONS="${_LIB}/functions"
 _HELPER_SCRIPTS="${_LIB}/helper-scripts"
+_OTHER="${LIB}/other"
 
 #############################
 #                           #
@@ -72,13 +73,7 @@ export PATH
 #                        #
 ##########################
 
-# Only run inside Byobu
-if [[ -n "$BYOBU_TTY" ]]; then
-
-  # Fastfetch (like Neofetch)
-  command -v fastfetch >/dev/null 2>&1 && fastfetch
-
-fi
+[ -f "${_OTHER}/fastfetch.sh" ] && . "${_OTHER}/fastfetch.sh"
 
 #############################
 #                           #
@@ -90,6 +85,7 @@ unset _ALIASES
 unset _COMPLETIONS
 unset _FUNCTIONS
 unset _HELPER_SCRIPTS
+unset _OTHER
 
 # (in reverse-order, not sure it matters but here it is...)
 unset _LIB
