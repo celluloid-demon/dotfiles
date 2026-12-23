@@ -60,7 +60,7 @@ _HELPER_SCRIPTS="${_LIB}/helper-scripts"
 
 if ! [[ "$PATH" =~ "${_HELPER_SCRIPTS}:" ]]; then
 
-    PATH="${_HELPER_SCRIPTS}:${PATH}"
+  PATH="${_HELPER_SCRIPTS}:${PATH}"
 
 fi
 
@@ -72,8 +72,13 @@ export PATH
 #                        #
 ##########################
 
-# Fastfetch (like Neofetch)
-command -v fastfetch >/dev/null 2>&1 && fastfetch
+# Only run inside Byobu
+if [[ -n "$BYOBU_TTY" ]]; then
+
+  # Fastfetch (like Neofetch)
+  command -v fastfetch >/dev/null 2>&1 && fastfetch
+
+fi
 
 #############################
 #                           #
