@@ -75,9 +75,17 @@ export PATH
 #                           #
 #############################
 
+[ -f "${_PATCHES}/check.purge-byobu-timer.sh" ] && . "${_PATCHES}/check.purge-byobu-timer.sh"
+
 DOTFILE_PATCHES="${_PATCHES}"
 
 export DOTFILE_PATCHES
+
+###########################
+#                         #
+#          Other          #
+#                         #
+###########################
 
 #############################
 #                           #
