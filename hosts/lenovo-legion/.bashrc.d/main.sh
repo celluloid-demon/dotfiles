@@ -13,8 +13,8 @@ _ALIASES="${_LIB}/aliases"
 _COMPLETIONS="${_LIB}/completions"
 _FUNCTIONS="${_LIB}/functions"
 _HELPER_SCRIPTS="${_LIB}/helper-scripts"
-_OTHER="${LIB}/other"
-_PATCHES="${LIB}/patches"
+_OTHER="${_LIB}/other"
+_PATCHES="${_LIB}/patches"
 
 #############################
 #                           #
@@ -76,9 +76,6 @@ export PATH
 #############################
 
 DOTFILE_PATCHES="${_PATCHES}"
-
-# debug
-echo "$DOTFILE_PATCHES"
 
 export DOTFILE_PATCHES
 
