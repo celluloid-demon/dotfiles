@@ -67,15 +67,6 @@ fi
 
 export PATH
 
-##########################
-#                        #
-#          Misc          #
-#                        #
-##########################
-
-# (Execute; do not source)
-[ -f "${_OTHER}/fastfetch.sh" ] && ./"${_OTHER}/fastfetch.sh"
-
 #############################
 #                           #
 #          Cleanup          #
