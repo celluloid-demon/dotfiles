@@ -1,4 +1,10 @@
 
+###############################
+#                             #
+#          Bootstrap          #
+#                             #
+###############################
+
 # Declare (temporary) constants, will unset later (incompatible with 'readonly')
 _DOTFILES="${HOME}/.dotfiles"
 _LIB="${_DOTFILES}/lib/bash"
@@ -60,7 +66,21 @@ fi
 
 export PATH
 
-# Cleanup
+##########################
+#                        #
+#          Misc          #
+#                        #
+##########################
+
+# Fastfetch (like Neofetch)
+command -v fastfetch >/dev/null 2>&1 && fastfetch
+
+#############################
+#                           #
+#          Cleanup          #
+#                           #
+#############################
+
 unset _ALIASES
 unset _COMPLETIONS
 unset _FUNCTIONS
