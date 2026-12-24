@@ -28,7 +28,10 @@ main() {
 
     ansible-playbook \
         "${DOTFILE_PLAYBOOKS}/${preset}.yml" \
+        --inventory localhost, \
         --ask-become-pass
+
+        # Note: The trailing comma in localhost, is intentional. It tells Ansible to interpret this as an inline host list rather than a filename. @ai
 
 }
 
