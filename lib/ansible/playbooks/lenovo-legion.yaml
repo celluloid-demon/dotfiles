@@ -1,0 +1,17 @@
+---
+- name: Install packages for lenovo-legion
+  hosts: localhost
+  connection: local
+  become: true
+
+  tasks:
+    - name: Ensure packages are installed
+      ansible.builtin.dnf:
+        name:
+          - btop
+          - byobu
+          - fastfetch
+          - git
+          - htop
+          - micro
+        state: present
