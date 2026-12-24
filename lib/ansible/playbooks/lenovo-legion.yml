@@ -18,3 +18,9 @@
           - htop
           - micro
         state: present
+      register: package_install
+
+    - name: Display newly installed packages
+      ansible.builtin.debug:
+        msg: "{{ package_install.results }}"
+      when: package_install.changed
