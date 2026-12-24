@@ -26,14 +26,9 @@ main() {
 
     done
 
-    # todo tmp
-    echo "You chose: ${preset}!"
-
-    # ansible-playbook \
-
-    #     "${HOME}/Scripts/Ansible/packages.yml" \
-    #     --extra-vars "preset=${preset}" \
-    #     --ask-become-pass
+    ansible-playbook \
+        "${DOTFILE_PLAYBOOKS}/${preset}.yml" \
+        --ask-become-pass
 
 }
 

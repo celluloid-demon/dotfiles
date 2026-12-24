@@ -16,6 +16,8 @@ _HELPER_SCRIPTS="${_LIB}/helper-scripts"
 _OTHER="${_LIB}/other"
 _PATCHES="${_LIB}/patches"
 
+_PLAYBOOKS="${_DOTFILES}/lib/ansible/playbooks"
+
 #############################
 #                           #
 #          Aliases          #
@@ -81,6 +83,16 @@ DOTFILE_PATCHES="${_PATCHES}"
 
 export DOTFILE_PATCHES
 
+#########################################
+#                                       #
+#          Playbooks (Ansible)          #
+#                                       #
+#########################################
+
+DOTFILE_PLAYBOOKS="${_PLAYBOOKS}"
+
+export DOTFILE_PLAYBOOKS
+
 ###########################
 #                         #
 #          Other          #
@@ -98,6 +110,8 @@ unset _COMPLETIONS
 unset _FUNCTIONS
 unset _HELPER_SCRIPTS
 unset _OTHER
+unset _PATCHES
+unset _PLAYBOOKS
 
 # (in reverse-order, not sure it matters but here it is...)
 unset _LIB
